@@ -1,0 +1,232 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+.container-fluid{
+
+    background-color: whitesmoke;
+     width: 99vw;
+     align-items: center;
+}
+
+#start{
+
+ background-color: lightgreen;
+ height: 60px;
+ border-radius: 10px;
+ 
+
+}
+ section2 #herosection {
+    background-color: whitesmoke;
+    height: 110vh;
+ }
+
+
+.short{
+    color: lightgreen;
+    background-color: #e6f9ec;
+    font-size: 25px;
+}
+
+#started{
+    height: 50px;   
+    width: 30%;
+    font-size: medium;
+    background-color: lightgreen;
+    border-radius: 10px;
+}
+#cloud{
+    height: 50px;
+    width: 30%;
+    font-size: medium;
+     background-color: lightgreen;
+     border-radius: 10px;
+}
+    #herosection .container{
+     display: flex;
+ 
+    }
+
+    .herochild {
+        width: 50%;
+
+  
+    }
+    #child1{
+      
+        padding: 10px;
+        width: 49% ;
+        height: 90vh;
+        font: 64px Outfit,sans-serif;
+    }
+    
+    #child2 {   
+        padding: 10px;
+        width: 49% ;
+        height: 90vh;
+       
+}
+#child1 h4{
+    font: 18px Outfit,sans-serif;
+    color: #415069;
+}
+
+
+.introSection .container{
+    display: flex;
+   
+}
+ #introtext{
+    padding-top: 8% ;
+    padding-left: 5%;
+
+}
+
+
+section3 .introSection{
+    height:110vh;
+}
+
+.section4child{
+     background-color: whitesmoke
+}
+
+.row #col1{
+    height: 250px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 20px;
+    border: solid lightgreen;
+     cursor: pointer;
+    transition: 0.3s ease;
+}
+.row #col2{
+    height: 250px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 20px;
+    border: solid lightgreen;
+     cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.row #col3{
+    height: 250px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 20px;
+    border: solid lightgreen;
+     cursor: pointer;
+    transition: 0.3s ease;
+}
+
+
+
+.row #col4{
+    height: 250px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 20px;
+    border: solid lightgreen;
+     cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.row #col5{
+    margin: 10px;
+    text-align: center;
+    border-radius: 20px;
+    border: solid lightgreen;
+     cursor: pointer;
+    transition: 0.3s ease;
+;
+}
+.row #col6{
+    margin: 10px;
+    text-align: center;
+    border-radius: 20px;
+    border: solid lightgreen;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    
+}
+#col1:hover {
+  background-color:lightgreen;
+   transform: translateY(-10px);
+}
+#col2:hover {
+  background-color:lightgreen;
+   transform: translateY(-10px);
+}
+#col3:hover {
+  background-color:lightgreen;
+   transform: translateY(-10px);
+}
+#col4:hover {
+  background-color:lightgreen;
+   transform: translateY(-10px);
+}
+#col5:hover {
+  background-color:lightgreen;
+   transform: translateY(-10px);
+}
+#col6:hover {
+  background-color:lightgreen;
+   transform: translateY(-10px);
+}
+#sec4Part h1{
+    text-align: center;
+    margin: 30px;
+    font-weight: bold;
+}
+
+.sectionchoose .container{
+    display: flex;
+
+}
+
+#choosechild1 p h4{
+    padding: 20%;
+
+}
+.smallsection{
+    margin-top: 10%;
+    background-color: #03C343;
+}
+
+.smallsection #smallchild{
+    width: 100%;
+    height: 50vh;
+
+}
+
+.smallsection .container{
+    display: flex
+}
+
+.container #subsmall{
+    margin-left:25%;
+}
+
+
+.container #subsmall1{
+    margin-top:8%;
+}
+
+.subsmall{
+    color: white;
+}
+
+.section7 #section7child{
+    display: flex;
+
+}
+
+#section7child  .sec7child{
+    margin: 10px;
+}
